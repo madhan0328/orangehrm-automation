@@ -1,0 +1,48 @@
+[2026-03-06T04:27:24.090Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T04:27:31.150Z] [INFO ] Login page loaded
+[2026-03-06T04:27:31.151Z] [INFO ] Logging in as: Admin
+[2026-03-06T04:27:31.153Z] [DEBUG] Filling username with: Admin
+[2026-03-06T04:27:31.260Z] [DEBUG] Filling password with: admin123
+[2026-03-06T04:27:31.358Z] [DEBUG] Clicking: Login button
+[2026-03-06T04:27:33.161Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T04:27:33.164Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T04:27:37.444Z] [INFO ] Employee List page loaded
+[2026-03-06T04:27:37.445Z] [INFO ] Clicking Add Employee button
+[2026-03-06T04:27:37.446Z] [DEBUG] Clicking: Add Employee button
+[2026-03-06T04:27:38.896Z] [INFO ] Navigated to Add Employee page
+[2026-03-06T04:27:39.838Z] [PASS ] ✅ Add Employee page loaded
+[2026-03-06T04:27:39.839Z] [INFO ] Filling basic info: John3122 Michael Doe3122
+[2026-03-06T04:27:39.840Z] [DEBUG] Filling First Name with: John3122
+[2026-03-06T04:27:39.954Z] [DEBUG] Filling Middle Name with: Michael
+[2026-03-06T04:27:40.053Z] [DEBUG] Filling Last Name with: Doe3122
+[2026-03-06T04:27:40.157Z] [INFO ] Setting Employee ID: EMP243657
+[2026-03-06T04:27:40.275Z] [INFO ] Saving employee record
+[2026-03-06T04:27:40.276Z] [DEBUG] Clicking: Save button
+[2026-03-06T04:27:47.109Z] [PASS ] ✅ Employee saved - redirected to Personal Details
+[2026-03-06T04:27:47.115Z] [PASS ] ✅ Setup: Employee created for personal details tests: John3122 Doe3122
+[2026-03-06T04:27:48.147Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T04:27:54.888Z] [INFO ] Login page loaded
+[2026-03-06T04:27:54.889Z] [INFO ] Logging in as: Admin
+[2026-03-06T04:27:54.890Z] [DEBUG] Filling username with: Admin
+[2026-03-06T04:27:55.001Z] [DEBUG] Filling password with: admin123
+[2026-03-06T04:27:55.115Z] [DEBUG] Clicking: Login button
+[2026-03-06T04:27:58.079Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T04:27:58.082Z] [INFO ] ============================================================
+[2026-03-06T04:27:58.084Z] [INFO ] TEST STARTED: TC_PD_02 - Submit Personal Details
+[2026-03-06T04:27:58.085Z] [INFO ] ============================================================
+[2026-03-06T04:27:58.087Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T04:28:03.919Z] [INFO ] Employee List page loaded
+[2026-03-06T04:28:03.921Z] [INFO ] Searching by Employee ID: EMP243657
+[2026-03-06T04:28:03.977Z] [DEBUG] Filling Employee ID with: EMP243657
+[2026-03-06T04:28:04.224Z] [INFO ] Clicking Search button
+[2026-03-06T04:28:04.225Z] [DEBUG] Clicking: Search button
+[2026-03-06T04:28:10.188Z] [INFO ] Navigated to Personal Details page
+[2026-03-06T04:28:10.190Z] [INFO ] --- STEP 1: Fill driver license number ---
+[2026-03-06T04:28:10.191Z] [INFO ] Setting driver license: DL3122
+[2026-03-06T04:28:11.231Z] [INFO ] --- STEP 2: Save personal details ---
+[2026-03-06T04:28:11.232Z] [INFO ] Saving personal details
+[2026-03-06T04:28:11.233Z] [DEBUG] Clicking: Save button
+[2026-03-06T04:28:14.391Z] [PASS ] ✅ Success toast: SuccessSuccessfully Updated×
+[2026-03-06T04:28:14.392Z] [INFO ] --- STEP 3: Verify success toast ---
+[2026-03-06T04:28:14.475Z] [PASS ] ✅ Personal details saved successfully
+[2026-03-06T04:28:14.476Z] [INFO ] --- STEP 4: Reload and verify data persisted ---

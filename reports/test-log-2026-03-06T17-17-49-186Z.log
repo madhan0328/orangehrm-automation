@@ -1,0 +1,421 @@
+[2026-03-06T17:17:52.582Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:18:01.183Z] [INFO ] Login page loaded
+[2026-03-06T17:18:01.185Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:18:01.188Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:18:01.407Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:18:01.558Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:18:04.560Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:18:04.561Z] [INFO ] Pre-condition: Logged in successfully
+[2026-03-06T17:18:04.564Z] [INFO ] ============================================================
+[2026-03-06T17:18:04.565Z] [INFO ] TEST STARTED: TC_EMP_01 - Create Employee
+[2026-03-06T17:18:04.567Z] [INFO ] ============================================================
+[2026-03-06T17:18:04.570Z] [INFO ] --- STEP 1: Navigate to Employee List ---
+[2026-03-06T17:18:04.571Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T17:18:09.602Z] [INFO ] Employee List page loaded
+[2026-03-06T17:18:09.603Z] [INFO ] --- STEP 2: Click Add Employee button ---
+[2026-03-06T17:18:09.605Z] [INFO ] Clicking Add Employee button
+[2026-03-06T17:18:09.606Z] [DEBUG] Clicking: Add Employee button
+[2026-03-06T17:18:10.491Z] [INFO ] Navigated to Add Employee page
+[2026-03-06T17:18:10.492Z] [INFO ] --- STEP 3: Fill in employee details ---
+[2026-03-06T17:18:11.392Z] [PASS ] ✅ Add Employee page loaded
+[2026-03-06T17:18:11.394Z] [INFO ] Filling basic info: John9881 Michael Doe9881
+[2026-03-06T17:18:11.396Z] [DEBUG] Filling First Name with: John9881
+[2026-03-06T17:18:11.499Z] [DEBUG] Filling Middle Name with: Michael
+[2026-03-06T17:18:11.600Z] [DEBUG] Filling Last Name with: Doe9881
+[2026-03-06T17:18:11.692Z] [INFO ] Setting Employee ID: EMP469202
+[2026-03-06T17:18:11.806Z] [INFO ] Saving employee record
+[2026-03-06T17:18:11.807Z] [DEBUG] Clicking: Save button
+[2026-03-06T17:18:19.753Z] [PASS ] ✅ Employee saved - redirected to Personal Details
+[2026-03-06T17:18:19.754Z] [INFO ] --- STEP 4: Verify redirect to Personal Details page ---
+[2026-03-06T17:18:19.760Z] [PASS ] ✅ Employee created: John9881 Doe9881
+[2026-03-06T17:18:21.237Z] [INFO ] Employee ID saved: 
+[2026-03-06T17:18:21.239Z] [PASS ] TEST PASSED: TC_EMP_01
+[2026-03-06T17:18:21.240Z] [INFO ] ============================================================
+[2026-03-06T17:18:22.412Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:18:34.266Z] [INFO ] Login page loaded
+[2026-03-06T17:18:34.267Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:18:34.268Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:18:34.360Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:18:34.443Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:18:37.026Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:18:37.028Z] [INFO ] Pre-condition: Logged in successfully
+[2026-03-06T17:18:37.032Z] [INFO ] ============================================================
+[2026-03-06T17:18:37.033Z] [INFO ] TEST STARTED: TC_EMP_02 - Search by Name
+[2026-03-06T17:18:37.034Z] [INFO ] ============================================================
+[2026-03-06T17:18:37.035Z] [INFO ] --- STEP 1: Navigate to Employee List ---
+[2026-03-06T17:18:37.036Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T17:18:45.742Z] [INFO ] Employee List page loaded
+[2026-03-06T17:18:45.743Z] [INFO ] --- STEP 2: Search for employee: John9881 Doe9881 ---
+[2026-03-06T17:18:45.744Z] [INFO ] Searching by employee name: John9881
+[2026-03-06T17:18:47.473Z] [INFO ] Clicking Search button
+[2026-03-06T17:18:47.474Z] [DEBUG] Clicking: Search button
+[2026-03-06T17:18:49.614Z] [INFO ] --- STEP 3: Verify employee appears in results ---
+[2026-03-06T17:18:49.615Z] [INFO ] Looking for employee: John9881 Doe9881
+[2026-03-06T17:18:51.142Z] [PASS ] ✅ Found employee: John9881 Doe9881
+[2026-03-06T17:18:51.155Z] [PASS ] TEST PASSED: TC_EMP_02
+[2026-03-06T17:18:51.156Z] [INFO ] ============================================================
+[2026-03-06T17:18:52.020Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:19:04.543Z] [INFO ] Login page loaded
+[2026-03-06T17:19:04.545Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:19:04.546Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:19:04.644Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:19:04.702Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:19:08.266Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:19:08.268Z] [INFO ] Pre-condition: Logged in successfully
+[2026-03-06T17:19:08.270Z] [INFO ] ============================================================
+[2026-03-06T17:19:08.271Z] [INFO ] TEST STARTED: TC_EMP_03 - Search by Employee ID
+[2026-03-06T17:19:08.272Z] [INFO ] ============================================================
+[2026-03-06T17:19:08.274Z] [INFO ] --- STEP 1: Navigate to Employee List ---
+[2026-03-06T17:19:08.275Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T17:19:15.722Z] [INFO ] Employee List page loaded
+[2026-03-06T17:19:15.723Z] [INFO ] --- STEP 2: Search by Employee ID: EMP469202 ---
+[2026-03-06T17:19:15.725Z] [INFO ] Searching by Employee ID: EMP469202
+[2026-03-06T17:19:15.750Z] [DEBUG] Filling Employee ID with: EMP469202
+[2026-03-06T17:19:15.850Z] [INFO ] Clicking Search button
+[2026-03-06T17:19:15.851Z] [DEBUG] Clicking: Search button
+[2026-03-06T17:19:17.997Z] [INFO ] --- STEP 3: Verify employee found ---
+[2026-03-06T17:19:21.522Z] [INFO ] Found 1 employee rows
+[2026-03-06T17:19:21.526Z] [PASS ] TEST PASSED: TC_EMP_03
+[2026-03-06T17:19:21.527Z] [INFO ] ============================================================
+[2026-03-06T17:19:22.589Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:19:41.127Z] [INFO ] Login page loaded
+[2026-03-06T17:19:41.129Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:19:41.130Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:19:41.250Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:19:41.330Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:19:47.186Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:19:47.188Z] [INFO ] Pre-condition: Logged in successfully
+[2026-03-06T17:19:47.191Z] [INFO ] ============================================================
+[2026-03-06T17:19:47.192Z] [INFO ] TEST STARTED: TC_EMP_04 - Search Non-Existent Employee
+[2026-03-06T17:19:47.193Z] [INFO ] ============================================================
+[2026-03-06T17:19:47.194Z] [INFO ] --- STEP 1: Navigate to Employee List ---
+[2026-03-06T17:19:47.194Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T17:19:53.240Z] [INFO ] Employee List page loaded
+[2026-03-06T17:19:53.241Z] [INFO ] --- STEP 2: Search for non-existent employee name ---
+[2026-03-06T17:19:54.313Z] [INFO ] Clicking Search button
+[2026-03-06T17:19:54.316Z] [DEBUG] Clicking: Search button
+[2026-03-06T17:19:56.481Z] [INFO ] --- STEP 3: Verify no records found message ---
+[2026-03-06T17:19:58.501Z] [INFO ] Rows found: 0
+[2026-03-06T17:19:58.509Z] [PASS ] ✅ No results shown for non-existent employee
+[2026-03-06T17:19:58.510Z] [PASS ] TEST PASSED: TC_EMP_04
+[2026-03-06T17:19:58.511Z] [INFO ] ============================================================
+[2026-03-06T17:19:59.313Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:20:14.642Z] [INFO ] Login page loaded
+[2026-03-06T17:20:14.644Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:20:14.644Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:20:14.723Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:20:14.777Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:20:17.218Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:20:17.219Z] [INFO ] Pre-condition: Logged in successfully
+[2026-03-06T17:20:17.222Z] [INFO ] ============================================================
+[2026-03-06T17:20:17.222Z] [INFO ] TEST STARTED: TC_EMP_05 - Reset Search Filters
+[2026-03-06T17:20:17.223Z] [INFO ] ============================================================
+[2026-03-06T17:20:17.224Z] [INFO ] --- STEP 1: Navigate to Employee List ---
+[2026-03-06T17:20:17.224Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T17:20:22.268Z] [INFO ] Employee List page loaded
+[2026-03-06T17:20:22.269Z] [INFO ] --- STEP 2: Enter search criteria ---
+[2026-03-06T17:20:22.327Z] [INFO ] --- STEP 3: Click Reset button ---
+[2026-03-06T17:20:22.332Z] [INFO ] Resetting search filters
+[2026-03-06T17:20:22.334Z] [DEBUG] Clicking: Reset button
+[2026-03-06T17:20:24.441Z] [INFO ] --- STEP 4: Verify search fields are cleared ---
+[2026-03-06T17:20:24.455Z] [PASS ] ✅ Search filters cleared successfully
+[2026-03-06T17:20:24.456Z] [PASS ] TEST PASSED: TC_EMP_05
+[2026-03-06T17:20:24.457Z] [INFO ] ============================================================
+[2026-03-06T17:20:25.131Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:20:33.258Z] [INFO ] Login page loaded
+[2026-03-06T17:20:33.259Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:20:33.260Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:20:33.335Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:20:33.400Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:20:35.546Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:20:35.548Z] [INFO ] Pre-condition: Logged in successfully
+[2026-03-06T17:20:35.552Z] [INFO ] ============================================================
+[2026-03-06T17:20:35.554Z] [INFO ] TEST STARTED: TC_EMP_06 - Edit Employee
+[2026-03-06T17:20:35.555Z] [INFO ] ============================================================
+[2026-03-06T17:20:35.556Z] [INFO ] --- STEP 1: Navigate to Employee List ---
+[2026-03-06T17:20:35.557Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T17:20:40.421Z] [INFO ] Employee List page loaded
+[2026-03-06T17:20:40.422Z] [INFO ] --- STEP 2: Search for the employee ---
+[2026-03-06T17:20:40.423Z] [INFO ] Searching by employee name: John9881
+[2026-03-06T17:20:42.127Z] [INFO ] Clicking Search button
+[2026-03-06T17:20:42.129Z] [DEBUG] Clicking: Search button
+[2026-03-06T17:20:46.282Z] [INFO ] --- STEP 3: Click Edit button for employee ---
+[2026-03-06T17:20:49.174Z] [INFO ] --- STEP 4: Wait for Personal Details page ---
+[2026-03-06T17:20:49.181Z] [INFO ] --- STEP 5: Update employee first name ---
+[2026-03-06T17:20:50.093Z] [INFO ] --- STEP 6: Save changes ---
+[2026-03-06T17:20:51.634Z] [INFO ] --- STEP 7: Verify success toast ---
+[2026-03-06T17:20:52.488Z] [PASS ] ✅ Employee details updated successfully
+[2026-03-06T17:20:57.205Z] [PASS ] TEST PASSED: TC_EMP_06
+[2026-03-06T17:20:57.206Z] [INFO ] ============================================================
+[2026-03-06T17:20:57.892Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:21:11.745Z] [INFO ] Login page loaded
+[2026-03-06T17:21:11.746Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:21:11.747Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:21:11.823Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:21:11.890Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:21:13.646Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:21:13.648Z] [INFO ] Pre-condition: Logged in successfully
+[2026-03-06T17:21:13.650Z] [INFO ] ============================================================
+[2026-03-06T17:21:13.651Z] [INFO ] TEST STARTED: TC_EMP_07 - Delete Employee
+[2026-03-06T17:21:13.652Z] [INFO ] ============================================================
+[2026-03-06T17:21:13.653Z] [INFO ] --- STEP 1: Create a temporary employee to delete ---
+[2026-03-06T17:21:13.654Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T17:21:17.914Z] [INFO ] Employee List page loaded
+[2026-03-06T17:21:17.915Z] [INFO ] Clicking Add Employee button
+[2026-03-06T17:21:17.916Z] [DEBUG] Clicking: Add Employee button
+[2026-03-06T17:21:18.837Z] [INFO ] Navigated to Add Employee page
+[2026-03-06T17:21:19.726Z] [PASS ] ✅ Add Employee page loaded
+[2026-03-06T17:21:19.727Z] [INFO ] Filling basic info: ToDelete Michael Temp3653
+[2026-03-06T17:21:19.728Z] [DEBUG] Filling First Name with: ToDelete
+[2026-03-06T17:21:19.803Z] [DEBUG] Filling Middle Name with: Michael
+[2026-03-06T17:21:19.879Z] [DEBUG] Filling Last Name with: Temp3653
+[2026-03-06T17:21:19.948Z] [INFO ] Setting Employee ID: EMP673653
+[2026-03-06T17:21:20.029Z] [INFO ] Saving employee record
+[2026-03-06T17:21:20.030Z] [DEBUG] Clicking: Save button
+[2026-03-06T17:21:25.813Z] [PASS ] ✅ Employee saved - redirected to Personal Details
+[2026-03-06T17:21:25.820Z] [INFO ] Temp employee created: ToDelete Temp3653
+[2026-03-06T17:21:25.821Z] [INFO ] --- STEP 2: Navigate to Employee List ---
+[2026-03-06T17:21:25.822Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T17:21:30.333Z] [INFO ] Employee List page loaded
+[2026-03-06T17:21:30.335Z] [INFO ] --- STEP 3: Search for the temp employee ---
+[2026-03-06T17:21:30.336Z] [INFO ] Searching by Employee ID: EMP673653
+[2026-03-06T17:21:30.360Z] [DEBUG] Filling Employee ID with: EMP673653
+[2026-03-06T17:21:30.434Z] [INFO ] Clicking Search button
+[2026-03-06T17:21:30.436Z] [DEBUG] Clicking: Search button
+[2026-03-06T17:21:34.572Z] [INFO ] --- STEP 4: Click Delete button for the employee ---
+[2026-03-06T17:21:34.713Z] [INFO ] --- STEP 5: Confirm deletion ---
+[2026-03-06T17:21:34.887Z] [INFO ] --- STEP 6: Verify success toast ---
+[2026-03-06T17:21:35.729Z] [PASS ] ✅ Employee deleted successfully
+[2026-03-06T17:21:35.730Z] [INFO ] --- STEP 7: Verify employee no longer appears ---
+[2026-03-06T17:21:37.741Z] [PASS ] ✅ Employee record deleted from the system
+[2026-03-06T17:21:37.743Z] [PASS ] TEST PASSED: TC_EMP_07
+[2026-03-06T17:21:37.743Z] [INFO ] ============================================================
+[2026-03-06T17:21:38.605Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:21:47.321Z] [INFO ] Login page loaded
+[2026-03-06T17:21:47.323Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:21:47.324Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:21:47.398Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:21:47.467Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:21:49.228Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:21:49.230Z] [INFO ] Pre-condition: Logged in successfully
+[2026-03-06T17:21:49.245Z] [INFO ] ============================================================
+[2026-03-06T17:21:49.247Z] [INFO ] TEST STARTED: TC_EMP_08 - Empty Required Fields
+[2026-03-06T17:21:49.248Z] [INFO ] ============================================================
+[2026-03-06T17:21:49.249Z] [INFO ] --- STEP 1: Navigate to Add Employee page ---
+[2026-03-06T17:21:49.250Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T17:21:54.946Z] [INFO ] Employee List page loaded
+[2026-03-06T17:21:54.947Z] [INFO ] Clicking Add Employee button
+[2026-03-06T17:21:54.947Z] [DEBUG] Clicking: Add Employee button
+[2026-03-06T17:21:55.908Z] [INFO ] Navigated to Add Employee page
+[2026-03-06T17:21:55.909Z] [INFO ] --- STEP 2: Try to save without filling any details ---
+[2026-03-06T17:21:56.803Z] [PASS ] ✅ Add Employee page loaded
+[2026-03-06T17:21:57.857Z] [INFO ] --- STEP 3: Verify validation errors ---
+[2026-03-06T17:21:59.223Z] [PASS ] ✅ 3 validation error(s) shown for empty required fields
+[2026-03-06T17:21:59.224Z] [PASS ] TEST PASSED: TC_EMP_08
+[2026-03-06T17:21:59.224Z] [INFO ] ============================================================
+[2026-03-06T17:22:00.082Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:22:08.655Z] [INFO ] Login page loaded
+[2026-03-06T17:22:08.657Z] [INFO ] ============================================================
+[2026-03-06T17:22:08.658Z] [INFO ] TEST STARTED: TC_LOGIN_01 - Valid Login
+[2026-03-06T17:22:08.659Z] [INFO ] ============================================================
+[2026-03-06T17:22:08.660Z] [INFO ] --- STEP 1: Navigate to login page ---
+[2026-03-06T17:22:08.694Z] [PASS ] ✅ Login page is visible
+[2026-03-06T17:22:08.696Z] [INFO ] --- STEP 2: Enter valid credentials and login ---
+[2026-03-06T17:22:08.697Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:22:08.698Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:22:08.785Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:22:08.943Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:22:11.102Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:22:11.103Z] [INFO ] --- STEP 3: Verify dashboard is loaded ---
+[2026-03-06T17:22:12.155Z] [PASS ] ✅ Dashboard loaded successfully
+[2026-03-06T17:22:12.165Z] [PASS ] ✅ User is logged in
+[2026-03-06T17:22:12.167Z] [PASS ] TEST PASSED: TC_LOGIN_01
+[2026-03-06T17:22:12.168Z] [INFO ] ============================================================
+[2026-03-06T17:22:14.057Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:22:35.167Z] [INFO ] Login page loaded
+[2026-03-06T17:22:35.169Z] [INFO ] ============================================================
+[2026-03-06T17:22:35.170Z] [INFO ] TEST STARTED: TC_LOGIN_02 - Logout
+[2026-03-06T17:22:35.171Z] [INFO ] ============================================================
+[2026-03-06T17:22:35.172Z] [INFO ] --- STEP 1: Login with valid credentials ---
+[2026-03-06T17:22:35.173Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:22:35.174Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:22:35.257Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:22:35.324Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:22:37.290Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:22:37.291Z] [INFO ] --- STEP 2: Perform logout ---
+[2026-03-06T17:22:37.292Z] [INFO ] Performing logout
+[2026-03-06T17:22:37.293Z] [DEBUG] Clicking: User dropdown
+[2026-03-06T17:22:38.815Z] [DEBUG] Clicking: Logout menu item
+[2026-03-06T17:22:43.038Z] [PASS ] ✅ Logout successful
+[2026-03-06T17:22:43.039Z] [INFO ] --- STEP 3: Verify user is redirected to login page ---
+[2026-03-06T17:22:43.984Z] [PASS ] ✅ User is logged out - Login page visible
+[2026-03-06T17:22:43.985Z] [PASS ] TEST PASSED: TC_LOGIN_02
+[2026-03-06T17:22:43.986Z] [INFO ] ============================================================
+[2026-03-06T17:22:44.719Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:23:16.494Z] [INFO ] Login page loaded
+[2026-03-06T17:23:16.496Z] [INFO ] ============================================================
+[2026-03-06T17:23:16.497Z] [INFO ] TEST STARTED: TC_LOGIN_03 - Login Page URL
+[2026-03-06T17:23:16.498Z] [INFO ] ============================================================
+[2026-03-06T17:23:16.502Z] [PASS ] ✅ Login URL verified: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+[2026-03-06T17:23:16.503Z] [PASS ] TEST PASSED: TC_LOGIN_03
+[2026-03-06T17:23:16.504Z] [INFO ] ============================================================
+[2026-03-06T17:23:18.135Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:23:25.430Z] [INFO ] Login page loaded
+[2026-03-06T17:23:25.432Z] [INFO ] ============================================================
+[2026-03-06T17:23:25.433Z] [INFO ] TEST STARTED: TC_LOGIN_04 - Invalid Credentials
+[2026-03-06T17:23:25.433Z] [INFO ] ============================================================
+[2026-03-06T17:23:25.434Z] [INFO ] --- STEP 1: Enter invalid credentials ---
+[2026-03-06T17:23:25.435Z] [INFO ] Logging in as: wrongUser
+[2026-03-06T17:23:25.435Z] [DEBUG] Filling username with: wrongUser
+[2026-03-06T17:23:25.510Z] [DEBUG] Filling password with: wrongPass
+[2026-03-06T17:23:25.575Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:23:26.675Z] [INFO ] --- STEP 2: Verify error message is displayed ---
+[2026-03-06T17:23:27.718Z] [INFO ] Error message: Invalid credentials
+[2026-03-06T17:23:27.723Z] [PASS ] ✅ Error message verified: Invalid credentials
+[2026-03-06T17:23:27.724Z] [INFO ] --- STEP 3: Verify still on login page ---
+[2026-03-06T17:23:27.727Z] [PASS ] TEST PASSED: TC_LOGIN_04
+[2026-03-06T17:23:27.727Z] [INFO ] ============================================================
+[2026-03-06T17:23:28.481Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:23:36.938Z] [INFO ] Login page loaded
+[2026-03-06T17:23:36.940Z] [INFO ] ============================================================
+[2026-03-06T17:23:36.941Z] [INFO ] TEST STARTED: TC_LOGIN_05 - Empty Credentials
+[2026-03-06T17:23:36.941Z] [INFO ] ============================================================
+[2026-03-06T17:23:36.943Z] [INFO ] --- STEP 1: Click Login without entering credentials ---
+[2026-03-06T17:23:36.944Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:23:37.051Z] [INFO ] --- STEP 2: Verify required field validation errors ---
+[2026-03-06T17:23:37.068Z] [PASS ] ✅ Field validation errors are shown
+[2026-03-06T17:23:37.069Z] [PASS ] TEST PASSED: TC_LOGIN_05
+[2026-03-06T17:23:37.070Z] [INFO ] ============================================================
+[2026-03-06T17:23:37.773Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:24:11.588Z] [INFO ] Login page loaded
+[2026-03-06T17:24:11.590Z] [INFO ] ============================================================
+[2026-03-06T17:24:11.591Z] [INFO ] TEST STARTED: TC_LOGIN_06 - Empty Username
+[2026-03-06T17:24:11.592Z] [INFO ] ============================================================
+[2026-03-06T17:24:11.593Z] [INFO ] --- STEP 1: Enter only password, leave username empty ---
+[2026-03-06T17:24:11.594Z] [INFO ] Logging in as: 
+[2026-03-06T17:24:11.595Z] [DEBUG] Filling username with: 
+[2026-03-06T17:24:11.655Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:24:11.717Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:24:11.766Z] [INFO ] --- STEP 2: Verify username required error ---
+[2026-03-06T17:24:11.777Z] [PASS ] ✅ Field validation errors are shown
+[2026-03-06T17:24:11.779Z] [PASS ] TEST PASSED: TC_LOGIN_06
+[2026-03-06T17:24:11.780Z] [INFO ] ============================================================
+[2026-03-06T17:24:14.725Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:24:22.105Z] [INFO ] Login page loaded
+[2026-03-06T17:24:22.107Z] [INFO ] ============================================================
+[2026-03-06T17:24:22.108Z] [INFO ] TEST STARTED: TC_LOGIN_07 - Empty Password
+[2026-03-06T17:24:22.108Z] [INFO ] ============================================================
+[2026-03-06T17:24:22.109Z] [INFO ] --- STEP 1: Enter only username, leave password empty ---
+[2026-03-06T17:24:22.111Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:24:22.113Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:24:22.189Z] [DEBUG] Filling password with: 
+[2026-03-06T17:24:22.263Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:24:22.321Z] [INFO ] --- STEP 2: Verify password required error ---
+[2026-03-06T17:24:22.332Z] [PASS ] ✅ Field validation errors are shown
+[2026-03-06T17:24:22.334Z] [PASS ] TEST PASSED: TC_LOGIN_07
+[2026-03-06T17:24:22.335Z] [INFO ] ============================================================
+[2026-03-06T17:24:22.991Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:24:37.030Z] [INFO ] Login page loaded
+[2026-03-06T17:24:37.032Z] [INFO ] ============================================================
+[2026-03-06T17:24:37.033Z] [INFO ] TEST STARTED: TC_LOGIN_08 - Wrong Password
+[2026-03-06T17:24:37.034Z] [INFO ] ============================================================
+[2026-03-06T17:24:37.035Z] [INFO ] --- STEP 1: Enter correct username with wrong password ---
+[2026-03-06T17:24:37.036Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:24:37.037Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:24:37.121Z] [DEBUG] Filling password with: wrongpassword123
+[2026-03-06T17:24:37.192Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:24:39.049Z] [INFO ] --- STEP 2: Verify invalid credentials error ---
+[2026-03-06T17:24:40.116Z] [INFO ] Error message: Invalid credentials
+[2026-03-06T17:24:40.120Z] [PASS ] ✅ Error message verified: Invalid credentials
+[2026-03-06T17:24:40.121Z] [PASS ] TEST PASSED: TC_LOGIN_08
+[2026-03-06T17:24:40.122Z] [INFO ] ============================================================
+[2026-03-06T17:24:40.889Z] [INFO ] SETUP: Creating employee...
+[2026-03-06T17:24:40.891Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:24:48.264Z] [INFO ] Login page loaded
+[2026-03-06T17:24:48.266Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:24:48.266Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:24:48.338Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:24:48.403Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:24:50.239Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:25:03.120Z] [PASS ] ✅ SETUP DONE — URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/284
+[2026-03-06T17:25:03.724Z] [INFO ] ============================================================
+[2026-03-06T17:25:03.727Z] [INFO ] TEST STARTED: TC_PD_01
+[2026-03-06T17:25:03.728Z] [INFO ] ============================================================
+[2026-03-06T17:25:03.729Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:25:12.802Z] [INFO ] Login page loaded
+[2026-03-06T17:25:12.803Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:25:12.804Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:25:12.881Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:25:12.943Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:25:15.073Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:25:19.335Z] [INFO ] Found    → "John5592" "Doe5592"
+[2026-03-06T17:25:19.337Z] [INFO ] Expected → "John5592" "Doe5592"
+[2026-03-06T17:25:19.342Z] [PASS ] TEST PASSED: TC_PD_01
+[2026-03-06T17:25:19.344Z] [INFO ] ============================================================
+[2026-03-06T17:25:20.093Z] [INFO ] ============================================================
+[2026-03-06T17:25:20.094Z] [INFO ] TEST STARTED: TC_PD_02
+[2026-03-06T17:25:20.095Z] [INFO ] ============================================================
+[2026-03-06T17:25:20.096Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:25:40.496Z] [INFO ] Login page loaded
+[2026-03-06T17:25:40.497Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:25:40.499Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:25:40.583Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:25:40.642Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:25:42.508Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:25:47.966Z] [PASS ] ✅ Saved successfully
+[2026-03-06T17:25:52.206Z] [PASS ] TEST PASSED: TC_PD_02
+[2026-03-06T17:25:52.207Z] [INFO ] ============================================================
+[2026-03-06T17:25:52.810Z] [INFO ] ============================================================
+[2026-03-06T17:25:52.812Z] [INFO ] TEST STARTED: TC_PD_03
+[2026-03-06T17:25:52.813Z] [INFO ] ============================================================
+[2026-03-06T17:25:52.814Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:26:06.643Z] [INFO ] Login page loaded
+[2026-03-06T17:26:06.645Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:26:06.646Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:26:06.722Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:26:06.791Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:26:08.760Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:26:16.625Z] [PASS ] ✅ Nationality and marital status saved
+[2026-03-06T17:26:16.627Z] [PASS ] TEST PASSED: TC_PD_03
+[2026-03-06T17:26:16.627Z] [INFO ] ============================================================
+[2026-03-06T17:26:17.281Z] [INFO ] ============================================================
+[2026-03-06T17:26:17.285Z] [INFO ] TEST STARTED: TC_PD_04
+[2026-03-06T17:26:17.290Z] [INFO ] ============================================================
+[2026-03-06T17:26:17.291Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:26:29.001Z] [INFO ] Login page loaded
+[2026-03-06T17:26:29.003Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:26:29.004Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:26:29.083Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:26:29.152Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:26:30.953Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:26:36.245Z] [PASS ] ✅ Updated to: John5592Edit
+[2026-03-06T17:26:41.041Z] [PASS ] TEST PASSED: TC_PD_04
+[2026-03-06T17:26:41.043Z] [INFO ] ============================================================
+[2026-03-06T17:26:41.805Z] [INFO ] ============================================================
+[2026-03-06T17:26:41.806Z] [INFO ] TEST STARTED: TC_PD_05
+[2026-03-06T17:26:41.807Z] [INFO ] ============================================================
+[2026-03-06T17:26:41.808Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:26:48.872Z] [INFO ] Login page loaded
+[2026-03-06T17:26:48.873Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:26:48.874Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:26:48.967Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:26:49.026Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:26:50.590Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:26:55.183Z] [INFO ] Employee ID: "EMP880642"
+[2026-03-06T17:26:55.189Z] [PASS ] TEST PASSED: TC_PD_05
+[2026-03-06T17:26:55.190Z] [INFO ] ============================================================
+[2026-03-06T17:26:55.931Z] [INFO ] ============================================================
+[2026-03-06T17:26:55.934Z] [INFO ] TEST STARTED: TC_PD_06
+[2026-03-06T17:26:55.935Z] [INFO ] ============================================================
+[2026-03-06T17:26:55.936Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T17:27:11.832Z] [INFO ] Login page loaded
+[2026-03-06T17:27:11.833Z] [INFO ] Logging in as: Admin
+[2026-03-06T17:27:11.834Z] [DEBUG] Filling username with: Admin
+[2026-03-06T17:27:11.909Z] [DEBUG] Filling password with: admin123
+[2026-03-06T17:27:11.966Z] [DEBUG] Clicking: Login button
+[2026-03-06T17:27:13.661Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T17:27:17.148Z] [INFO ] Before: John5592 Doe5592
+[2026-03-06T17:27:21.597Z] [INFO ] After: John5592 Doe5592
+[2026-03-06T17:27:21.601Z] [PASS ] ✅ Data persisted correctly
+[2026-03-06T17:27:21.602Z] [PASS ] TEST PASSED: TC_PD_06
+[2026-03-06T17:27:21.603Z] [INFO ] ============================================================

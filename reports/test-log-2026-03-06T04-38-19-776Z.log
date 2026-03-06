@@ -1,0 +1,41 @@
+[2026-03-06T04:38:21.313Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T04:38:28.731Z] [INFO ] Login page loaded
+[2026-03-06T04:38:28.732Z] [INFO ] Logging in as: Admin
+[2026-03-06T04:38:28.734Z] [DEBUG] Filling username with: Admin
+[2026-03-06T04:38:28.849Z] [DEBUG] Filling password with: admin123
+[2026-03-06T04:38:28.934Z] [DEBUG] Clicking: Login button
+[2026-03-06T04:38:30.649Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T04:38:30.651Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T04:38:36.387Z] [INFO ] Employee List page loaded
+[2026-03-06T04:38:36.389Z] [INFO ] Clicking Add Employee button
+[2026-03-06T04:38:36.390Z] [DEBUG] Clicking: Add Employee button
+[2026-03-06T04:38:37.418Z] [INFO ] Navigated to Add Employee page
+[2026-03-06T04:38:38.322Z] [PASS ] ✅ Add Employee page loaded
+[2026-03-06T04:38:38.324Z] [INFO ] Filling basic info: John1447 Michael Doe1447
+[2026-03-06T04:38:38.325Z] [DEBUG] Filling First Name with: John1447
+[2026-03-06T04:38:38.410Z] [DEBUG] Filling Middle Name with: Michael
+[2026-03-06T04:38:38.496Z] [DEBUG] Filling Last Name with: Doe1447
+[2026-03-06T04:38:38.568Z] [INFO ] Setting Employee ID: EMP899801
+[2026-03-06T04:38:38.642Z] [INFO ] Saving employee record
+[2026-03-06T04:38:38.644Z] [DEBUG] Clicking: Save button
+[2026-03-06T04:38:47.445Z] [PASS ] ✅ Employee saved - redirected to Personal Details
+[2026-03-06T04:38:47.452Z] [PASS ] ✅ Setup: Employee created for personal details tests: John1447 Doe1447
+[2026-03-06T04:38:48.009Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T04:38:56.848Z] [INFO ] Login page loaded
+[2026-03-06T04:38:56.850Z] [INFO ] Logging in as: Admin
+[2026-03-06T04:38:56.850Z] [DEBUG] Filling username with: Admin
+[2026-03-06T04:38:56.940Z] [DEBUG] Filling password with: admin123
+[2026-03-06T04:38:57.009Z] [DEBUG] Clicking: Login button
+[2026-03-06T04:39:00.953Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T04:39:00.957Z] [INFO ] ============================================================
+[2026-03-06T04:39:00.959Z] [INFO ] TEST STARTED: TC_PD_01 - Verify Employee Name
+[2026-03-06T04:39:00.960Z] [INFO ] ============================================================
+[2026-03-06T04:39:00.961Z] [INFO ] Navigating to: /web/index.php/pim/viewEmployeeList
+[2026-03-06T04:39:07.989Z] [INFO ] Employee List page loaded
+[2026-03-06T04:39:07.990Z] [INFO ] Searching by Employee ID: EMP899801
+[2026-03-06T04:39:08.013Z] [DEBUG] Filling Employee ID with: EMP899801
+[2026-03-06T04:39:08.096Z] [INFO ] Clicking Search button
+[2026-03-06T04:39:08.100Z] [DEBUG] Clicking: Search button
+[2026-03-06T04:39:15.160Z] [INFO ] Navigated to Personal Details page
+[2026-03-06T04:39:17.105Z] [PASS ] ✅ Personal Details page loaded
+[2026-03-06T04:39:17.134Z] [INFO ] Employee name from form:  

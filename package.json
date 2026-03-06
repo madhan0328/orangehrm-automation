@@ -1,0 +1,20 @@
+{
+  "name": "orangehrm-automation",
+  "version": "1.0.0",
+  "description": "Playwright UI Automation Framework for OrangeHRM",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:login": "npx playwright test tests/login.spec.ts",
+    "test:employee": "npx playwright test tests/employee.spec.ts",
+    "test:personal": "npx playwright test tests/personal-details.spec.ts",
+    "test:report": "npx playwright show-report",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}

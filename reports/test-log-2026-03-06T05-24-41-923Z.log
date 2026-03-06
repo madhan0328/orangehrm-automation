@@ -1,0 +1,90 @@
+[2026-03-06T05:24:43.477Z] [INFO ] SETUP: Creating employee...
+[2026-03-06T05:24:43.482Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T05:24:50.622Z] [INFO ] Login page loaded
+[2026-03-06T05:24:50.624Z] [INFO ] Logging in as: Admin
+[2026-03-06T05:24:50.625Z] [DEBUG] Filling username with: Admin
+[2026-03-06T05:24:50.711Z] [DEBUG] Filling password with: admin123
+[2026-03-06T05:24:50.780Z] [DEBUG] Clicking: Login button
+[2026-03-06T05:24:52.531Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T05:25:04.534Z] [PASS ] ✅ SETUP DONE — URL: https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/300
+[2026-03-06T05:25:05.270Z] [INFO ] ============================================================
+[2026-03-06T05:25:05.272Z] [INFO ] TEST STARTED: TC_PD_01
+[2026-03-06T05:25:05.273Z] [INFO ] ============================================================
+[2026-03-06T05:25:05.274Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T05:25:12.314Z] [INFO ] Login page loaded
+[2026-03-06T05:25:12.316Z] [INFO ] Logging in as: Admin
+[2026-03-06T05:25:12.316Z] [DEBUG] Filling username with: Admin
+[2026-03-06T05:25:12.433Z] [DEBUG] Filling password with: admin123
+[2026-03-06T05:25:12.503Z] [DEBUG] Clicking: Login button
+[2026-03-06T05:25:14.254Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T05:25:17.500Z] [INFO ] Found    → "John7505" "Doe7505"
+[2026-03-06T05:25:17.501Z] [INFO ] Expected → "John7505" "Doe7505"
+[2026-03-06T05:25:17.511Z] [PASS ] TEST PASSED: TC_PD_01
+[2026-03-06T05:25:17.512Z] [INFO ] ============================================================
+[2026-03-06T05:25:18.112Z] [INFO ] ============================================================
+[2026-03-06T05:25:18.113Z] [INFO ] TEST STARTED: TC_PD_02
+[2026-03-06T05:25:18.114Z] [INFO ] ============================================================
+[2026-03-06T05:25:18.115Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T05:25:24.268Z] [INFO ] Login page loaded
+[2026-03-06T05:25:24.269Z] [INFO ] Logging in as: Admin
+[2026-03-06T05:25:24.270Z] [DEBUG] Filling username with: Admin
+[2026-03-06T05:25:24.349Z] [DEBUG] Filling password with: admin123
+[2026-03-06T05:25:24.419Z] [DEBUG] Clicking: Login button
+[2026-03-06T05:25:26.140Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T05:25:31.529Z] [PASS ] ✅ Saved successfully
+[2026-03-06T05:25:35.662Z] [PASS ] TEST PASSED: TC_PD_02
+[2026-03-06T05:25:35.664Z] [INFO ] ============================================================
+[2026-03-06T05:25:36.396Z] [INFO ] ============================================================
+[2026-03-06T05:25:36.398Z] [INFO ] TEST STARTED: TC_PD_03
+[2026-03-06T05:25:36.399Z] [INFO ] ============================================================
+[2026-03-06T05:25:36.399Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T05:25:43.410Z] [INFO ] Login page loaded
+[2026-03-06T05:25:43.412Z] [INFO ] Logging in as: Admin
+[2026-03-06T05:25:43.413Z] [DEBUG] Filling username with: Admin
+[2026-03-06T05:25:43.490Z] [DEBUG] Filling password with: admin123
+[2026-03-06T05:25:43.554Z] [DEBUG] Clicking: Login button
+[2026-03-06T05:25:45.167Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T05:25:51.845Z] [PASS ] ✅ Nationality and marital status saved
+[2026-03-06T05:25:51.846Z] [PASS ] TEST PASSED: TC_PD_03
+[2026-03-06T05:25:51.847Z] [INFO ] ============================================================
+[2026-03-06T05:25:52.571Z] [INFO ] ============================================================
+[2026-03-06T05:25:52.573Z] [INFO ] TEST STARTED: TC_PD_04
+[2026-03-06T05:25:52.574Z] [INFO ] ============================================================
+[2026-03-06T05:25:52.575Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T05:25:58.953Z] [INFO ] Login page loaded
+[2026-03-06T05:25:58.955Z] [INFO ] Logging in as: Admin
+[2026-03-06T05:25:58.955Z] [DEBUG] Filling username with: Admin
+[2026-03-06T05:25:59.036Z] [DEBUG] Filling password with: admin123
+[2026-03-06T05:25:59.098Z] [DEBUG] Clicking: Login button
+[2026-03-06T05:26:00.781Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T05:26:07.374Z] [PASS ] ✅ Updated to: John7505Edit
+[2026-03-06T05:26:12.111Z] [PASS ] TEST PASSED: TC_PD_04
+[2026-03-06T05:26:12.112Z] [INFO ] ============================================================
+[2026-03-06T05:26:12.876Z] [INFO ] ============================================================
+[2026-03-06T05:26:12.877Z] [INFO ] TEST STARTED: TC_PD_05
+[2026-03-06T05:26:12.878Z] [INFO ] ============================================================
+[2026-03-06T05:26:12.879Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T05:26:23.700Z] [INFO ] Login page loaded
+[2026-03-06T05:26:23.701Z] [INFO ] Logging in as: Admin
+[2026-03-06T05:26:23.703Z] [DEBUG] Filling username with: Admin
+[2026-03-06T05:26:23.775Z] [DEBUG] Filling password with: admin123
+[2026-03-06T05:26:23.840Z] [DEBUG] Clicking: Login button
+[2026-03-06T05:26:25.513Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T05:26:30.051Z] [INFO ] Employee ID: "EMP681926"
+[2026-03-06T05:26:30.056Z] [PASS ] TEST PASSED: TC_PD_05
+[2026-03-06T05:26:30.057Z] [INFO ] ============================================================
+[2026-03-06T05:26:30.675Z] [INFO ] ============================================================
+[2026-03-06T05:26:30.676Z] [INFO ] TEST STARTED: TC_PD_06
+[2026-03-06T05:26:30.677Z] [INFO ] ============================================================
+[2026-03-06T05:26:30.678Z] [INFO ] Navigating to: /web/index.php/auth/login
+[2026-03-06T05:26:37.625Z] [INFO ] Login page loaded
+[2026-03-06T05:26:37.626Z] [INFO ] Logging in as: Admin
+[2026-03-06T05:26:37.627Z] [DEBUG] Filling username with: Admin
+[2026-03-06T05:26:37.710Z] [DEBUG] Filling password with: admin123
+[2026-03-06T05:26:37.771Z] [DEBUG] Clicking: Login button
+[2026-03-06T05:26:39.519Z] [PASS ] ✅ Login successful - Dashboard loaded
+[2026-03-06T05:26:42.742Z] [INFO ] Before: John7505 Doe7505
+[2026-03-06T05:26:46.970Z] [INFO ] After: John7505 Doe7505
+[2026-03-06T05:26:46.975Z] [PASS ] ✅ Data persisted correctly
+[2026-03-06T05:26:46.976Z] [PASS ] TEST PASSED: TC_PD_06
+[2026-03-06T05:26:46.976Z] [INFO ] ============================================================
